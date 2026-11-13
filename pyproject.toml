@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyobiee"
+version = "0.3.0"
+authors = [
+  { name="Timur Kazyev", email="frmail@vk.com" },
+]
+description = "Python wrapper for OBIEE"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "zeep>=4.0",
+  "requests>=2.25",
+  "pandas>=1.5",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/kazei92/pyobiee"
+"Bug Tracker" = "https://github.com/kazei92/pyobiee/issues"

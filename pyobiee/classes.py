@@ -2,6 +2,8 @@ from zeep import Client, Settings
 from zeep.transports import Transport
 from requests import Session
 
+__all__ = ['SAWSessionService', 'XMLViewService', 'get_available_services']
+
 
 class SAWSessionService():
 
@@ -32,10 +34,6 @@ class SAWSessionService():
     def get_session_variable(self, names, session_id):
         return self.service.getSessionVariable(names, session_id)
 
-    def impersonate(self, name, password, impersonate_id):
-        session_id = self.service.getSessionVariable(name, password, impersonate_id)
-        return session_id
-    
     def keep_alive(self, session_id):
         self.service.keepAlive(session_id)
     

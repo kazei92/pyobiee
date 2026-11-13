@@ -1,10 +1,13 @@
 LICENSE.txt
 README.md
-setup.py
+pyproject.toml
 pyobiee/__init__.py
 pyobiee/classes.py
 pyobiee/functions.py
 pyobiee.egg-info/PKG-INFO
 pyobiee.egg-info/SOURCES.txt
 pyobiee.egg-info/dependency_links.txt
+pyobiee.egg-info/requires.txt
 pyobiee.egg-info/top_level.txt
+tests/test_get_rows.py
+tests/test_get_schema.py
